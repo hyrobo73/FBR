@@ -114,11 +114,12 @@ export function setupRoadview(map, shell) {
     hint.textContent = '파란 도로를 선택하면 로드뷰가 열립니다.';
   });
 
+
   kakao.maps.event.addListener(map, 'click', (event) => {
     if (!active) return;
     const position = event.latLng;
     const currentRequest = ++requestId;
-    hint.textContent = '로드뷰를 찾고 있습니다.';
+    hint.textContent = '로드뷰를 찾고 있어요.';
     client.getNearestPanoId(position, 50, (panoId) => {
       if (!active || currentRequest !== requestId) return;
       if (panoId == null) {
