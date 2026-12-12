@@ -113,6 +113,7 @@ const state = {
   query: '',
   map: null,
   markerManager: null,
+  roadview: null,
   locationMarker: null,
   selectedPlaceId: null,
   detailRequestId: 0,
@@ -222,6 +223,7 @@ function renderPlaces(places, { fit = true } = {}) {
   elements.list.replaceChildren(...places.map(createListItem));
   elements.count.textContent = `${places.length}곳`;
   state.markerManager.render(places);
+  state.roadview?.setPlaces(places);
   if (fit) cancelPendingMapFit = fitMapToPlaces(state.map, places);
   if (!places.length) setStatus('조건에 맞는 맛집을 찾지 못했어요.', 'empty');
   else setStatus();
@@ -591,7 +593,7 @@ async function initialize() {
   try {
     await loadKakaoMaps(import.meta.env.VITE_KAKAO_MAP_API_KEY);
     state.map = createConfiguredMap(elements.map, appConfig.map);
-    setupRoadview(state.map, elements.mapShell);
+    state.roadview = setupRoadview(state.map, elements.mapShell);
     mapControlStack = document.createElement('div');
     mapControlStack.className = 'map-control-stack';
     mapControlStack.innerHTML = '<div class="map-zoom-control" role="group" aria-label="지도 축척 조절"><button type="button" data-zoom-in aria-label="지도 확대">+</button><input type="range" min="1" max="14" step="1" aria-label="지도 축척" /><button type="button" data-zoom-out aria-label="지도 축소">−</button></div>';

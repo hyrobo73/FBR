@@ -20,7 +20,7 @@ const CATEGORY_MARKERS = {
   퓨전요리: { symbol: '🍽️', color: '#507cc4' },
 };
 
-function createMarkerImage(category, cache) {
+export function createMarkerImage(category, cache) {
   const style = CATEGORY_MARKERS[category] || { symbol: '🍽️', color: '#4d7f91' };
   const cacheKey = `${style.symbol}-${style.color}`;
   if (cache.has(cacheKey)) return cache.get(cacheKey);
@@ -35,6 +35,29 @@ function createMarkerImage(category, cache) {
   return image;
 }
 
+export function createMarkerLabels(position, place, showRatings = true) {
+  const ratingOverlay = showRatings && Number.isFinite(place.rating) && place.rating > 0
+    ? new kakao.maps.CustomOverlay({
+      position,
+      content: `<span class="marker-rating" aria-label="평점 ${place.rating.toFixed(1)}점">★ ${place.rating.toFixed(1)}</span>`,
+      yAnchor: 2.8,
+      zIndex: 3,
+    })
+    : null;
+  const nameOverlay = new kakao.maps.CustomOverlay({
+    position,
+    content: `<span class="marker-name">${escapeHtml(place.name)}</span>`,
+    yAnchor: 0.75,
+    zIndex: 3,
+  });
+  return { ratingOverlay, nameOverlay };
+}
+
+export function updateMarkerLabels(labels, map, level) {
+  labels.ratingOverlay?.setMap(level <= 3 ? map : null);
+  labels.nameOverlay.setMap(level <= 1 ? map : null);
+}
+
 export function createMarkerManager(map, onSelect, { showRatings = false } = {}) {
   const markers = new Map();
   const markerImages = new Map();
@@ -42,10 +65,7 @@ export function createMarkerManager(map, onSelect, { showRatings = false } = {})
 
   function updateLabels() {
     const level = map.getLevel();
-    markers.forEach(({ ratingOverlay, nameOverlay }) => {
-      ratingOverlay?.setMap(showRatings && level <= 3 ? map : null);
-      nameOverlay.setMap(level <= 1 ? map : null);
-    });
+    markers.forEach((entry) => updateMarkerLabels(entry, map, level));
   }
 
   kakao.maps.event.addListener(map, 'zoom_changed', updateLabels);
@@ -87,21 +107,8 @@ export function createMarkerManager(map, onSelect, { showRatings = false } = {})
         open(place);
         onSelect?.(place);
       });
-      const ratingOverlay = showRatings && Number.isFinite(place.rating) && place.rating > 0
-        ? new kakao.maps.CustomOverlay({
-          position: marker.getPosition(),
-          content: `<span class="marker-rating" aria-label="평점 ${place.rating.toFixed(1)}점">★ ${place.rating.toFixed(1)}</span>`,
-          yAnchor: 2.8,
-          zIndex: 3,
-        })
-        : null;
-      const nameOverlay = new kakao.maps.CustomOverlay({
-        position: marker.getPosition(),
-        content: `<span class="marker-name">${escapeHtml(place.name)}</span>`,
-        yAnchor: 0.75,
-        zIndex: 3,
-      });
-      markers.set(place.id, { marker, place, ratingOverlay, nameOverlay });
+      const labels = createMarkerLabels(marker.getPosition(), place, showRatings);
+      markers.set(place.id, { marker, place, ...labels });
     });
     updateLabels();
   }

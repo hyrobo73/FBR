@@ -1,4 +1,6 @@
 // Created: 2026-12-12 21:11:05 Asia/Seoul
+import { createMarkerImage, createMarkerLabels, updateMarkerLabels } from './markers.js';
+
 export function setupRoadview(map, shell) {
   const button = document.createElement('button');
   button.type = 'button';
@@ -13,7 +15,7 @@ export function setupRoadview(map, shell) {
   panel.className = 'roadview-panel';
   panel.hidden = true;
   panel.setAttribute('aria-label', '로드뷰');
-  panel.innerHTML = '<div class="roadview-canvas"></div><div class="roadview-minimap"><div class="roadview-minimap-canvas" aria-label="로드뷰 위치 지도"></div><button type="button" class="roadview-resize" aria-label="작은 지도 크기 조절" title="드래그하거나 방향키로 지도 크기 조절"></button></div><button type="button" class="roadview-close" aria-label="로드뷰 닫기">×</button>';
+  panel.innerHTML = '<div class="roadview-canvas"></div><div class="roadview-minimap"><div class="roadview-minimap-canvas" aria-label="로드뷰 위치 지도"></div><div class="roadview-map-zoom" role="group" aria-label="작은 지도 확대 및 축소"><button type="button" data-minimap-zoom="in" aria-label="작은 지도 확대">+</button><button type="button" data-minimap-zoom="out" aria-label="작은 지도 축소">−</button></div><button type="button" class="roadview-resize" aria-label="작은 지도 크기 조절" title="드래그하거나 방향키로 지도 크기 조절"></button></div><div class="roadview-map-status" role="status" hidden></div><button type="button" class="roadview-close" aria-label="로드뷰 닫기">×</button>';
   shell.append(panel);
 
   const hint = document.createElement('div');
@@ -30,8 +32,47 @@ export function setupRoadview(map, shell) {
   let directionIcon;
   let active = false;
   let requestId = 0;
+  let places = [];
+  let restaurantMarkers = [];
+  const markerImages = new Map();
   const minimapElement = panel.querySelector('.roadview-minimap');
   const resizeHandle = panel.querySelector('.roadview-resize');
+  const mapStatus = panel.querySelector('.roadview-map-status');
+
+  panel.querySelectorAll('[data-minimap-zoom]').forEach((button) => {
+    button.addEventListener('click', () => {
+      if (!miniMap) return;
+      const delta = button.dataset.minimapZoom === 'in' ? -1 : 1;
+      miniMap.setLevel(Math.max(1, Math.min(14, miniMap.getLevel() + delta)));
+    });
+  });
+
+  function renderRestaurants() {
+    restaurantMarkers.forEach(({ marker, ratingOverlay, nameOverlay }) => {
+      marker.setMap(null);
+      ratingOverlay?.setMap(null);
+      nameOverlay.setMap(null);
+    });
+    restaurantMarkers = [];
+    if (!miniMap) return;
+    restaurantMarkers = places.map((place) => {
+      const position = new kakao.maps.LatLng(place.lat, place.lng);
+      const marker = new kakao.maps.Marker({
+        map: miniMap,
+        position,
+        image: createMarkerImage(place.category, markerImages),
+        title: place.name,
+        clickable: false,
+      });
+      return { marker, ...createMarkerLabels(position, place) };
+    });
+    updateRestaurantLabels();
+  }
+
+  function updateRestaurantLabels() {
+    const level = miniMap.getLevel();
+    restaurantMarkers.forEach((entry) => updateMarkerLabels(entry, miniMap, level));
+  }
 
   function resizeMinimap(width, height) {
     const bounds = panel.getBoundingClientRect();
@@ -68,25 +109,46 @@ export function setupRoadview(map, shell) {
     resizeMinimap(bounds.width + (event.key === 'ArrowRight' ? 10 : event.key === 'ArrowLeft' ? -10 : 0), bounds.height + (event.key === 'ArrowUp' ? 10 : event.key === 'ArrowDown' ? -10 : 0));
   });
 
-  function syncRoadview() {
+  function syncPosition() {
     const position = roadview.getPosition();
     if (!position) return;
     directionOverlay.setPosition(position);
     miniMap.setCenter(position);
+  }
+
+  function syncDirection() {
     directionIcon.style.transform = `rotate(${roadview.getViewpoint().pan}deg)`;
   }
 
   function initializeRoadview(position) {
-    miniMap = new kakao.maps.Map(panel.querySelector('.roadview-minimap-canvas'), { center: position, level: 3, draggable: false, scrollwheel: false, disableDoubleClickZoom: true });
+    miniMap = new kakao.maps.Map(panel.querySelector('.roadview-minimap-canvas'), { center: position, level: 3, draggable: true, scrollwheel: true });
+    kakao.maps.event.addListener(miniMap, 'zoom_changed', updateRestaurantLabels);
+    new kakao.maps.RoadviewOverlay().setMap(miniMap);
     const marker = document.createElement('div');
     marker.className = 'roadview-direction';
     marker.innerHTML = '<span class="roadview-direction-arrow"></span><span class="roadview-direction-dot"></span>';
     directionIcon = marker.querySelector('.roadview-direction-arrow');
-    directionOverlay = new kakao.maps.CustomOverlay({ map: miniMap, position, content: marker, xAnchor: 0.5, yAnchor: 0.5 });
+    directionOverlay = new kakao.maps.CustomOverlay({ map: miniMap, position, content: marker, xAnchor: 0.5, yAnchor: 0.5, zIndex: 10 });
+    renderRestaurants();
     roadview = new kakao.maps.Roadview(panel.querySelector('.roadview-canvas'));
-    kakao.maps.event.addListener(roadview, 'init', syncRoadview);
-    kakao.maps.event.addListener(roadview, 'position_changed', syncRoadview);
-    kakao.maps.event.addListener(roadview, 'viewpoint_changed', syncRoadview);
+    kakao.maps.event.addListener(roadview, 'init', () => { syncPosition(); syncDirection(); });
+    kakao.maps.event.addListener(roadview, 'position_changed', syncPosition);
+    kakao.maps.event.addListener(roadview, 'viewpoint_changed', syncDirection);
+    kakao.maps.event.addListener(miniMap, 'click', (event) => {
+      const selectedPosition = event.latLng;
+      const currentRequest = ++requestId;
+      mapStatus.textContent = '로드뷰를 찾고 있어요.';
+      mapStatus.hidden = false;
+      client.getNearestPanoId(selectedPosition, 50, (panoId) => {
+        if (!active || panel.hidden || currentRequest !== requestId) return;
+        if (panoId == null) {
+          mapStatus.textContent = '로드뷰가 없습니다. 파란 도로를 선택해 주세요.';
+          return;
+        }
+        mapStatus.hidden = true;
+        roadview.setPanoId(panoId, selectedPosition);
+      });
+    });
   }
 
   function close() {
@@ -127,6 +189,7 @@ export function setupRoadview(map, shell) {
         return;
       }
       panel.hidden = false;
+      mapStatus.hidden = true;
       hint.textContent = '지도에서 다른 위치를 선택할 수 있습니다.';
       if (!roadview) initializeRoadview(position);
       roadview.setPanoId(panoId, position);
@@ -134,4 +197,11 @@ export function setupRoadview(map, shell) {
       miniMap.relayout();
     });
   });
+
+  return {
+    setPlaces(nextPlaces) {
+      places = nextPlaces;
+      renderRestaurants();
+    },
+  };
 }
