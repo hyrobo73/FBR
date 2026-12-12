@@ -40,17 +40,21 @@ export function createMarkerManager(map, onSelect, { showRatings = false } = {})
   const markerImages = new Map();
   const infoWindow = new kakao.maps.InfoWindow({ zIndex: 10 });
 
-  function updateRatings() {
-    const visible = showRatings && map.getLevel() <= 3;
-    markers.forEach(({ ratingOverlay }) => ratingOverlay?.setMap(visible ? map : null));
+  function updateLabels() {
+    const level = map.getLevel();
+    markers.forEach(({ ratingOverlay, nameOverlay }) => {
+      ratingOverlay?.setMap(showRatings && level <= 3 ? map : null);
+      nameOverlay.setMap(level <= 1 ? map : null);
+    });
   }
 
-  if (showRatings) kakao.maps.event.addListener(map, 'zoom_changed', updateRatings);
+  kakao.maps.event.addListener(map, 'zoom_changed', updateLabels);
 
   function clear() {
-    markers.forEach(({ marker, ratingOverlay }) => {
+    markers.forEach(({ marker, ratingOverlay, nameOverlay }) => {
       marker.setMap(null);
       ratingOverlay?.setMap(null);
+      nameOverlay.setMap(null);
     });
     markers.clear();
     infoWindow.close();
@@ -91,9 +95,15 @@ export function createMarkerManager(map, onSelect, { showRatings = false } = {})
           zIndex: 3,
         })
         : null;
-      markers.set(place.id, { marker, place, ratingOverlay });
+      const nameOverlay = new kakao.maps.CustomOverlay({
+        position: marker.getPosition(),
+        content: `<span class="marker-name">${escapeHtml(place.name)}</span>`,
+        yAnchor: 0.75,
+        zIndex: 3,
+      });
+      markers.set(place.id, { marker, place, ratingOverlay, nameOverlay });
     });
-    updateRatings();
+    updateLabels();
   }
 
   return { render, clear, open };
