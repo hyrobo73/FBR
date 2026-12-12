@@ -35,13 +35,23 @@ function createMarkerImage(category, cache) {
   return image;
 }
 
-export function createMarkerManager(map, onSelect) {
+export function createMarkerManager(map, onSelect, { showRatings = false } = {}) {
   const markers = new Map();
   const markerImages = new Map();
   const infoWindow = new kakao.maps.InfoWindow({ zIndex: 10 });
 
+  function updateRatings() {
+    const visible = showRatings && map.getLevel() <= 3;
+    markers.forEach(({ ratingOverlay }) => ratingOverlay?.setMap(visible ? map : null));
+  }
+
+  if (showRatings) kakao.maps.event.addListener(map, 'zoom_changed', updateRatings);
+
   function clear() {
-    markers.forEach(({ marker }) => marker.setMap(null));
+    markers.forEach(({ marker, ratingOverlay }) => {
+      marker.setMap(null);
+      ratingOverlay?.setMap(null);
+    });
     markers.clear();
     infoWindow.close();
   }
@@ -73,8 +83,17 @@ export function createMarkerManager(map, onSelect) {
         open(place);
         onSelect?.(place);
       });
-      markers.set(place.id, { marker, place });
+      const ratingOverlay = showRatings && Number.isFinite(place.rating) && place.rating > 0
+        ? new kakao.maps.CustomOverlay({
+          position: marker.getPosition(),
+          content: `<span class="marker-rating" aria-label="평점 ${place.rating.toFixed(1)}점">★ ${place.rating.toFixed(1)}</span>`,
+          yAnchor: 2.8,
+          zIndex: 3,
+        })
+        : null;
+      markers.set(place.id, { marker, place, ratingOverlay });
     });
+    updateRatings();
   }
 
   return { render, clear, open };

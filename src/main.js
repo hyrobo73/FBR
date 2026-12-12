@@ -603,7 +603,7 @@ async function initialize() {
     elements.mapShell.append(mapControlStack);
     mapZoomSlider = mapControlStack.querySelector('input[type="range"]');
     mapZoomSlider.value = String(appConfig.map.level);
-    state.markerManager = createMarkerManager(state.map, handlePlaceSelect);
+    state.markerManager = createMarkerManager(state.map, handlePlaceSelect, { showRatings: true });
     bindEvents();
     await loadRestaurants();
   } catch (error) {
