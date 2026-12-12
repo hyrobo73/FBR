@@ -1,5 +1,5 @@
 import './style.css';
-import yonginCsvUrl from '../맛집정보/favorite_restaurants_yongin.csv?url';
+import yonginCsvUrl from '../맛집정보/favorite_restaurants_YIN.csv?url';
 import yonginCoordinates from './data/favorite_restaurants_yongin.json';
 import gwangjuCoordinates from './data/favorite_restaurants_gwangju.json';
 import sungnamCoordinates from './data/favorite_restaurants_seongnam.json';
@@ -34,12 +34,13 @@ import gupCoordinates from './data/favorite_restaurants_gup.json';
 import { createConfiguredMap, fitMapToPlaces, loadKakaoMaps, YONGIN_CONFIG } from './map.js';
 import { findPlaceDetails, loadRestaurantCsv, locateRestaurants } from './places.js';
 import { createMarkerManager } from './markers.js';
+import { setupRoadview } from './roadview.js';
 import { getCurrentPosition, showCurrentPosition } from './geolocation.js';
 
 const cityKey = document.documentElement.dataset.city || 'yongin';
 const cityConfigs = {
-  yongin: { cityName: '용인시', source: 'favorite_restaurants_yongin.csv', coordinates: yonginCoordinates, map: YONGIN_CONFIG },
-  gwangju: { cityName: '광주시', source: 'favorite_restaurants_gwangju.csv', coordinates: gwangjuCoordinates, map: { center: { lat: 37.4095, lng: 127.2550 }, level: 9 } },
+  yongin: { cityName: '용인시', source: 'favorite_restaurants_YIN.csv', coordinates: yonginCoordinates, map: YONGIN_CONFIG },
+  gwangju: { cityName: '광주시', source: 'favorite_restaurants_GJU.csv', coordinates: gwangjuCoordinates, map: { center: { lat: 37.4095, lng: 127.2550 }, level: 9 } },
   sungnam: { cityName: '성남시', source: 'favorite_restaurants_seongnam.json', coordinates: sungnamCoordinates, map: { center: { lat: 37.4202, lng: 127.1265 }, level: 9 } },
   hanam: { cityName: '하남시', source: 'favorite_restaurants_hanam.json', coordinates: hanamCoordinates, map: { center: { lat: 37.5393, lng: 127.2148 }, level: 8 } },
   suwon: { cityName: '수원시', source: 'favorite_restaurants_suwon.json', coordinates: suwonCoordinates, map: { center: { lat: 37.2636, lng: 127.0286 }, level: 8 } },
@@ -590,6 +591,7 @@ async function initialize() {
   try {
     await loadKakaoMaps(import.meta.env.VITE_KAKAO_MAP_API_KEY);
     state.map = createConfiguredMap(elements.map, appConfig.map);
+    setupRoadview(state.map, elements.mapShell);
     mapControlStack = document.createElement('div');
     mapControlStack.className = 'map-control-stack';
     mapControlStack.innerHTML = '<div class="map-zoom-control" role="group" aria-label="지도 축척 조절"><button type="button" data-zoom-in aria-label="지도 확대">+</button><input type="range" min="1" max="14" step="1" aria-label="지도 축척" /><button type="button" data-zoom-out aria-label="지도 축소">−</button></div>';

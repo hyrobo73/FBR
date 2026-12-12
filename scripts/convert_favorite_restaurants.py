@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_INPUT = ROOT / "맛집정보" / "favorite_restaurants_pc.csv"
+DEFAULT_INPUT = ROOT / "맛집정보" / "favorite_restaurants_PCN.csv"
 DEFAULT_OUTPUT = ROOT / "src" / "data" / "favorite_restaurants_pc.json"
 
 

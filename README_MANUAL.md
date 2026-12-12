@@ -2,7 +2,7 @@
 
 ## 1. 프로젝트 소개
 
-용인시와 경기도 광주시의 음식점 정보를 지도와 목록으로 보여주는 반응형 웹 앱입니다. Vite로 빌드하고, Kakao Maps JavaScript API로 지도와 마커를 표시합니다.
+경기도 31개 시군의 음식점 정보를 지도와 목록으로 보여주는 반응형 웹 앱입니다. Vite로 빌드하고, Kakao Maps JavaScript API로 지도와 마커를 표시합니다.
 
 홈에서 지역을 고르면 지역별 지도 화면으로 이동합니다. 음식점명이나 주소를 검색하고, 카테고리별로 목록을 좁히거나, 내 위치를 지도에서 확인할 수 있습니다. 음식점의 Kakao Maps 링크도 열 수 있습니다.
 
@@ -23,9 +23,10 @@
 ```text
 .
 ├── index.html                         # 지역 선택 홈
-├── resto_yongin.html                  # 용인시 지도 페이지
-├── resto_gwangju.html                 # 광주시 지도 페이지
+├── resto_YIN.html                  # 용인시 지도 페이지
+├── resto_GJU.html                 # 광주시 지도 페이지
 ├── src/
+│   ├── gyeonggi-cities.js             # 31개 시군명과 지도 파일 코드
 │   ├── main.js                        # 페이지 설정, 데이터 로드, 검색·필터·화면 동작
 │   ├── map.js                         # Kakao Maps SDK 로드와 지도 초기화
 │   ├── markers.js                     # 음식점 마커와 지도 정보 창
@@ -38,8 +39,8 @@
 │       ├── favorite_restaurants_gwangju.json # 앱에서 사용하는 광주시 데이터
 
 ├── 맛집정보/
-│   ├── favorite_restaurants_yongin.csv  # 용인 원본 데이터
-│   └── favorite_restaurants_gwangju.csv # 광주시 원본 데이터
+│   ├── favorite_restaurants_YIN.csv  # 용인 원본 데이터
+│   └── favorite_restaurants_GJU.csv # 광주시 원본 데이터
 ├── scripts/
 │   └── convert_favorite_restaurants.py # CSV를 JSON으로 변환하는 보조 스크립트
 ├── .env.example                        # Kakao 키 설정 예시
@@ -52,16 +53,16 @@
 
 `yongin_geocoder.html`은 Vite 앱과 별도로 동작하는 오래된 수동 좌표 변환 도구입니다. 일반적인 웹 앱 실행에는 필요하지 않습니다.
 
-`scripts/convert_favorite_restaurants.py`는 npm 명령에 연결되지 않은 보조 도구입니다. 기본 입력과 출력 경로는 용인 파일이지만, 생성 레코드의 ID·도시·source 표시는 광주로 고정되어 있습니다. 표준 데이터 갱신에는 아래의 `npm run data:geocode` 명령을 사용하세요.
+`scripts/convert_favorite_restaurants.py`는 좌표가 포함된 CSV를 JSON으로 변환하는 보조 도구입니다. 기본 입력은 포천 CSV, 기본 출력은 포천 JSON이며 출력 파일명에서 도시 식별자를 가져옵니다.
 
 ### 데이터 흐름
 
 ```mermaid
 flowchart LR
-    A[지역 선택 홈 index.html] --> B[resto_yongin.html]
-    A --> C[resto_gwangju.html]
-    D[favorite_restaurants_yongin.csv] --> E[용인 좌표 생성 스크립트]
-    F[favorite_restaurants_gwangju.csv] --> G[광주 장소 매칭 스크립트]
+    A[지역 선택 홈 index.html] --> B[resto_YIN.html]
+    A --> C[resto_GJU.html]
+    D[favorite_restaurants_YIN.csv] --> E[용인 좌표 생성 스크립트]
+    F[favorite_restaurants_GJU.csv] --> G[광주 장소 매칭 스크립트]
     E --> H[favorite_restaurants_yongin.json]
     G --> I[favorite_restaurants_gwangju.json]
     H --> J[src/main.js]
@@ -72,6 +73,24 @@ flowchart LR
 ```
 
 웹 앱은 별도 백엔드나 런타임 CSV 서버 없이 JSON 파일을 번들에 포함해 사용합니다. 도시 페이지는 `data-city` 값으로 용인 또는 광주 설정을 선택합니다.
+
+### 경기도 시군 코드
+
+시군명과 코드는 `src/gyeonggi-cities.js`의 `GYEONGGI_CITIES` 객체에서 관리합니다. 지도 파일명은 `resto_코드.html`, 원본 CSV 파일명은 `맛집정보/favorite_restaurants_코드.csv` 형식입니다. `vite.config.js`가 이 객체를 읽어 31개 지도 페이지를 빌드합니다. 각 페이지의 `data-city`와 JSON 파일명은 음식점 데이터와 방문 통계를 연결하는 기존 내부 식별자를 사용합니다.
+
+| 시군 | 코드 | 시군 | 코드 | 시군 | 코드 |
+| --- | --- | --- | --- | --- | --- |
+| 수원시 | SWN | 용인시 | YIN | 고양시 | GYG |
+| 화성시 | HWS | 성남시 | SNM | 부천시 | BCN |
+| 남양주시 | NYJ | 안산시 | ASN | 평택시 | PTK |
+| 안양시 | ANY | 시흥시 | SHG | 파주시 | PAJ |
+| 김포시 | GMP | 의정부시 | UJB | 광주시 | GJU |
+| 하남시 | HNM | 광명시 | GME | 군포시 | GNP |
+| 양주시 | YJU | 오산시 | OSN | 이천시 | ICN |
+| 안성시 | ASG | 구리시 | GRI | 의왕시 | UWG |
+| 포천시 | PCN | 여주시 | YEJ | 동두천시 | DDC |
+| 과천시 | GCN | 가평군 | GPG | 양평군 | YPG |
+| 연천군 | YCN |  |  |  |  |
 
 ## 3. 실행 환경 및 Kakao 설정
 
@@ -107,8 +126,8 @@ npm run dev
 터미널에 표시된 로컬 주소를 엽니다. 기본 Vite 주소는 `http://localhost:5173`입니다.
 
 - 홈: `/`
-- 용인 지도: `/resto_yongin.html`
-- 광주시 지도: `/resto_gwangju.html`
+- 용인 지도: `/resto_YIN.html`
+- 광주시 지도: `/resto_GJU.html`
 
 홈 화면에서 지역 카드를 선택해도 각 지도 페이지로 이동할 수 있습니다. `.env`를 수정한 경우 개발 서버를 다시 시작하세요.
 
@@ -140,19 +159,13 @@ py -m http.server 8000 --bind 127.0.0.1
 전화번호, 경도, 위도, 카카오맵URL, 수집일시
 ```
 
-앱은 빌드 시 포함된 JSON 데이터를 우선 사용합니다. 지역별 데이터 생성 명령은 다음과 같습니다.
+앱은 빌드 시 포함된 JSON 데이터를 우선 사용합니다. 좌표가 포함된 CSV는 다음과 같이 변환할 수 있습니다. 예시는 포천의 기본 입력과 출력을 사용합니다.
 
 ```bash
-npm run data:geocode
-npm run data:geocode:gwangju
+python scripts/convert_favorite_restaurants.py
 ```
 
-- `npm run data:geocode`: `맛집정보/favorite_restaurants_yongin.csv`를 읽고 Kakao API로 좌표를 조회해 `src/data/favorite_restaurants_yongin.json`을 씁니다.
-- `npm run data:geocode:gwangju`: `맛집정보/favorite_restaurants_gwangju.csv`의 음식점명과 주소를 Kakao 장소와 비교해 `src/data/favorite_restaurants_gwangju.json`을 씁니다. 결과 JSON에는 매칭된 목록과 미매칭 목록이 포함됩니다.
-
-두 명령은 `.env`의 `KAKAO_REST_API_KEY`를 사용하고 네트워크 API 요청을 보냅니다. CSV만 수정하고 JSON을 갱신하지 않으면 기존 JSON을 계속 표시합니다. JSON을 갱신한 뒤에는 개발 서버 화면을 새로고침하고, 배포 사이트는 다시 빌드해 배포해야 합니다.
-
-좌표 생성 스크립트는 CSV에 이미 경도·위도가 있더라도 Kakao REST API에 주소 또는 장소를 조회합니다. API 키, 네트워크 연결, Kakao API 이용 가능 상태를 확인한 뒤 실행하세요.
+다른 지역은 입력 CSV와 기존 JSON 출력 경로를 인자로 지정합니다. 예: `python scripts/convert_favorite_restaurants.py 맛집정보/favorite_restaurants_GJU.csv src/data/favorite_restaurants_gwangju.json`. 출력 파일을 덮어쓰므로 기존 데이터 백업 및 결과 검토 후 사용하세요. CSV만 수정하면 기존 JSON이 계속 표시됩니다. JSON 갱신 후에는 화면을 새로고침하고 배포 사이트를 다시 빌드해야 합니다. `package.json`의 두 `data:geocode` 명령이 가리키는 스크립트는 현재 프로젝트에 없습니다.
 
 JSON 음식점 항목에는 보통 `id`, `name`, `rating`, `address`, `category`, `lat`, `lng`가 포함됩니다. 원본에 따라 `reviewCount`, `phone`, `url`, `kakaoId` 같은 추가 정보도 포함됩니다. 지도 화면은 `restaurants` 배열의 음식점만 표시합니다.
 
@@ -163,10 +176,9 @@ JSON 음식점 항목에는 보통 `id`, `name`, `rating`, `address`, `category`
 | 명령 | 설명 |
 | --- | --- |
 | `npm run dev` | Vite 개발 서버를 실행합니다. |
-| `npm run build` | 홈·용인·광주시 페이지를 `dist/`에 빌드합니다. |
+| `npm run build` | 홈과 31개 시군 페이지를 `dist/`에 빌드합니다. |
 | `npm run preview` | 빌드된 `dist/` 결과를 로컬에서 미리 봅니다. 먼저 `npm run build`를 실행해야 합니다. |
-| `npm run data:geocode` | 용인 CSV를 Kakao API로 조회해 JSON을 갱신합니다. |
-| `npm run data:geocode:gwangju` | 광주시 CSV의 Kakao 장소를 매칭해 JSON을 갱신합니다. |
+| `npm run data:geocode`, `npm run data:geocode:gwangju` | 대상 스크립트가 없어 현재 사용할 수 없습니다. |
 
 ## 8. 빌드 및 배포
 
@@ -210,7 +222,7 @@ npm run preview
 
 ## 10. 주요 수정 위치
 
-- 홈 화면과 지역별 표시 문구: `index.html`, `resto_yongin.html`, `resto_gwangju.html`
+- 홈 화면과 지역별 표시 문구: `index.html`, `resto_YIN.html`, `resto_GJU.html`
 - 홈 화면의 카드 숫자와 설명: `index.html`
 - 도시별 좌표와 데이터 선택: `src/main.js`
 - 지도 중심·확대 단계: `src/main.js`, `src/map.js`
