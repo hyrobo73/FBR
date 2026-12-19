@@ -1,17 +1,17 @@
 {
   "source": "favorite_restaurants_SHG.csv",
-  "generatedAt": "2026-10-16T13:28:41.884Z",
+  "generatedAt": "2026-12-19T13:24:15.130Z",
   "total": 192,
   "matchedCount": 192,
   "unmatchedCount": 0,
   "restaurants": [
     {
-      "id": "csv-sh-1",
+      "id": "csv-SHG-1",
       "name": "버터스케치",
       "rating": 5.0,
       "address": "경기 시흥시 서울대학로278번길 25-8",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36949491077495,
@@ -25,12 +25,12 @@
       "kakaoId": "1597405830"
     },
     {
-      "id": "csv-sh-2",
+      "id": "csv-SHG-2",
       "name": "면헌",
       "rating": 5.0,
       "address": "경기 시흥시 새재로17번길 6",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.381335435755,
@@ -44,12 +44,12 @@
       "kakaoId": "1892549027"
     },
     {
-      "id": "csv-sh-3",
+      "id": "csv-SHG-3",
       "name": "초밥전문점미",
       "rating": 5.0,
       "address": "경기 시흥시 장현서2길 22",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.371238941633145,
@@ -63,12 +63,12 @@
       "kakaoId": "1011418157"
     },
     {
-      "id": "csv-sh-4",
+      "id": "csv-SHG-4",
       "name": "돝집",
       "rating": 5.0,
       "address": "경기 시흥시 거북섬2길 25",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32737272749574,
@@ -82,12 +82,12 @@
       "kakaoId": "95306270"
     },
     {
-      "id": "csv-sh-5",
+      "id": "csv-SHG-5",
       "name": "노천민물장어 시흥장곡점",
       "rating": 5.0,
       "address": "경기 시흥시 장곡1로 15",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.379719864066324,
@@ -101,12 +101,12 @@
       "kakaoId": "976546985"
     },
     {
-      "id": "csv-sh-6",
+      "id": "csv-SHG-6",
       "name": "옛날김치찌개",
       "rating": 5.0,
       "address": "경기 시흥시 마유로446번길 14",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3534977298201,
@@ -120,12 +120,12 @@
       "kakaoId": "237179970"
     },
     {
-      "id": "csv-sh-7",
+      "id": "csv-SHG-7",
       "name": "팔팔순대",
       "rating": 5.0,
       "address": "경기 시흥시 소망공원로 323",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3279336522455,
@@ -139,12 +139,12 @@
       "kakaoId": "667352983"
     },
     {
-      "id": "csv-sh-8",
+      "id": "csv-SHG-8",
       "name": "미담족발 시흥본점",
       "rating": 5.0,
       "address": "경기 시흥시 신천로104번길 18",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4387641371718,
@@ -158,12 +158,12 @@
       "kakaoId": "903252826"
     },
     {
-      "id": "csv-sh-9",
+      "id": "csv-SHG-9",
       "name": "평양왕족발&순대국",
       "rating": 5.0,
       "address": "경기 시흥시 중심상가4길 18",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3437346224454,
@@ -177,12 +177,12 @@
       "kakaoId": "16560850"
     },
     {
-      "id": "csv-sh-10",
+      "id": "csv-SHG-10",
       "name": "간장게장백반",
       "rating": 5.0,
       "address": "경기 시흥시 은계로142번길 21",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4356277028902,
@@ -196,12 +196,12 @@
       "kakaoId": "461426946"
     },
     {
-      "id": "csv-sh-11",
+      "id": "csv-SHG-11",
       "name": "기절초풍감자탕",
       "rating": 5.0,
       "address": "경기 시흥시 비둘기공원6길 10",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44302086391213,
@@ -215,12 +215,12 @@
       "kakaoId": "1156305578"
     },
     {
-      "id": "csv-sh-12",
+      "id": "csv-SHG-12",
       "name": "장심도 한국본점",
       "rating": 4.9,
       "address": "경기 시흥시 범안로 288",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.45721918928411,
@@ -234,12 +234,12 @@
       "kakaoId": "1383032285"
     },
     {
-      "id": "csv-sh-13",
+      "id": "csv-SHG-13",
       "name": "청춘조개 별관",
       "rating": 4.9,
       "address": "경기 시흥시 오이도로 207-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3423928338756,
@@ -253,12 +253,12 @@
       "kakaoId": "1273107438"
     },
     {
-      "id": "csv-sh-14",
+      "id": "csv-SHG-14",
       "name": "조개88",
       "rating": 4.9,
       "address": "경기 시흥시 오이도로 131",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3481306737158,
@@ -272,12 +272,12 @@
       "kakaoId": "935090902"
     },
     {
-      "id": "csv-sh-15",
+      "id": "csv-SHG-15",
       "name": "조가네갑오징어 시흥은계호수점",
       "rating": 4.9,
       "address": "경기 시흥시 은계중앙로 238",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.445348034213026,
@@ -291,12 +291,12 @@
       "kakaoId": "1002212777"
     },
     {
-      "id": "csv-sh-16",
+      "id": "csv-SHG-16",
       "name": "100년장어촌 시흥본점",
       "rating": 4.9,
       "address": "경기 시흥시 계수로 70",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4480164016245,
@@ -310,12 +310,12 @@
       "kakaoId": "1531709131"
     },
     {
-      "id": "csv-sh-17",
+      "id": "csv-SHG-17",
       "name": "메밀향 추어정",
       "rating": 4.9,
       "address": "경기 시흥시 범안로 335-9",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4531118305693,
@@ -329,12 +329,12 @@
       "kakaoId": "810242354"
     },
     {
-      "id": "csv-sh-18",
+      "id": "csv-SHG-18",
       "name": "상일회관 시흥점",
       "rating": 4.9,
       "address": "경기 시흥시 은계번영길 28",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4365074513715,
@@ -348,12 +348,12 @@
       "kakaoId": "932090835"
     },
     {
-      "id": "csv-sh-19",
+      "id": "csv-SHG-19",
       "name": "무공돈까스 시흥거모점",
       "rating": 4.9,
       "address": "경기 시흥시 군자로504번길 1",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3449456408863,
@@ -367,12 +367,12 @@
       "kakaoId": "1644548016"
     },
     {
-      "id": "csv-sh-20",
+      "id": "csv-SHG-20",
       "name": "르뱅테이블",
       "rating": 4.9,
       "address": "경기 시흥시 배곧전원로 12-7",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37880756698702,
@@ -386,12 +386,12 @@
       "kakaoId": "1209821345"
     },
     {
-      "id": "csv-sh-21",
+      "id": "csv-SHG-21",
       "name": "빠띠바라",
       "rating": 4.9,
       "address": "경기 시흥시 신천로 82",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4376177590657,
@@ -405,12 +405,12 @@
       "kakaoId": "1500130223"
     },
     {
-      "id": "csv-sh-22",
+      "id": "csv-SHG-22",
       "name": "송가네막국수",
       "rating": 4.9,
       "address": "경기 시흥시 정왕천로408번길 23-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3431102648332,
@@ -424,12 +424,12 @@
       "kakaoId": "22890404"
     },
     {
-      "id": "csv-sh-23",
+      "id": "csv-SHG-23",
       "name": "소담촌 능곡점",
       "rating": 4.9,
       "address": "경기 시흥시 장현능곡로 192",
       "category": "샤브샤브",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3692263132447,
@@ -443,12 +443,12 @@
       "kakaoId": "1237254253"
     },
     {
-      "id": "csv-sh-24",
+      "id": "csv-SHG-24",
       "name": "미친소정육식당",
       "rating": 4.9,
       "address": "경기 시흥시 월곶중앙로 71",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3890893021668,
@@ -462,12 +462,12 @@
       "kakaoId": "1686085748"
     },
     {
-      "id": "csv-sh-25",
+      "id": "csv-SHG-25",
       "name": "스시유우히",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로278번길 8",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36961218118136,
@@ -481,12 +481,12 @@
       "kakaoId": "1712641749"
     },
     {
-      "id": "csv-sh-26",
+      "id": "csv-SHG-26",
       "name": "곱순네순대국",
       "rating": 4.9,
       "address": "경기 시흥시 은계호수로 31",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44464679077347,
@@ -500,12 +500,12 @@
       "kakaoId": "1544492480"
     },
     {
-      "id": "csv-sh-27",
+      "id": "csv-SHG-27",
       "name": "타슈켄트",
       "rating": 4.9,
       "address": "경기 시흥시 중심상가1길 3-6",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3442651512273,
@@ -519,12 +519,12 @@
       "kakaoId": "139920983"
     },
     {
-      "id": "csv-sh-28",
+      "id": "csv-SHG-28",
       "name": "담솥 은계호수점",
       "rating": 4.9,
       "address": "경기 시흥시 은계중앙로 237",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4451047889757,
@@ -538,12 +538,12 @@
       "kakaoId": "1298652643"
     },
     {
-      "id": "csv-sh-29",
+      "id": "csv-SHG-29",
       "name": "미스터카스테라 시흥점",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로264번길 12",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36798039839708,
@@ -557,12 +557,12 @@
       "kakaoId": "1974299807"
     },
     {
-      "id": "csv-sh-30",
+      "id": "csv-SHG-30",
       "name": "버섯정원 배곧501",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로264번길 12",
       "category": "샤브샤브",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3682666639445,
@@ -576,12 +576,12 @@
       "kakaoId": "1106314782"
     },
     {
-      "id": "csv-sh-31",
+      "id": "csv-SHG-31",
       "name": "배곱한우곱창",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로264번길 26-33",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3671271751296,
@@ -595,12 +595,12 @@
       "kakaoId": "1164840641"
     },
     {
-      "id": "csv-sh-32",
+      "id": "csv-SHG-32",
       "name": "참숯오리공장",
       "rating": 4.9,
       "address": "경기 시흥시 중심상가로 51",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.35214225879581,
@@ -614,12 +614,12 @@
       "kakaoId": "2037020273"
     },
     {
-      "id": "csv-sh-33",
+      "id": "csv-SHG-33",
       "name": "거북섬칼국수",
       "rating": 4.9,
       "address": "경기 시흥시 거북섬5길 16",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3210606235863,
@@ -633,12 +633,12 @@
       "kakaoId": "1807781191"
     },
     {
-      "id": "csv-sh-34",
+      "id": "csv-SHG-34",
       "name": "시흥조개구이무한리필",
       "rating": 4.9,
       "address": "경기 시흥시 은계번영길 25",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4368339987573,
@@ -652,12 +652,12 @@
       "kakaoId": "247594277"
     },
     {
-      "id": "csv-sh-35",
+      "id": "csv-SHG-35",
       "name": "청주냉삼 시흥능곡역점",
       "rating": 4.9,
       "address": "경기 시흥시 장현능곡로 155",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.370981346676,
@@ -671,12 +671,12 @@
       "kakaoId": "2082012557"
     },
     {
-      "id": "csv-sh-36",
+      "id": "csv-SHG-36",
       "name": "소문난양꼬치",
       "rating": 4.9,
       "address": "경기 시흥시 옥구상가3길 7-5",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3527968483308,
@@ -690,12 +690,12 @@
       "kakaoId": "812226050"
     },
     {
-      "id": "csv-sh-37",
+      "id": "csv-SHG-37",
       "name": "육리지 시흥능곡본점",
       "rating": 4.9,
       "address": "경기 시흥시 장현능곡로 155",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.370739775617885,
@@ -709,12 +709,12 @@
       "kakaoId": "879556024"
     },
     {
-      "id": "csv-sh-38",
+      "id": "csv-SHG-38",
       "name": "청솔횟집",
       "rating": 4.9,
       "address": "경기 시흥시 오이도로 235-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3410908096703,
@@ -728,12 +728,12 @@
       "kakaoId": "10846470"
     },
     {
-      "id": "csv-sh-39",
+      "id": "csv-SHG-39",
       "name": "남도추어탕",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로264번길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.368972264199,
@@ -747,12 +747,12 @@
       "kakaoId": "1023396705"
     },
     {
-      "id": "csv-sh-40",
+      "id": "csv-SHG-40",
       "name": "몽떼",
       "rating": 4.9,
       "address": "경기 시흥시 서울대학로278번길 19-13",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3703000506836,
@@ -766,12 +766,12 @@
       "kakaoId": "1527851431"
     },
     {
-      "id": "csv-sh-41",
+      "id": "csv-SHG-41",
       "name": "봉구스밥버거 은행점",
       "rating": 4.9,
       "address": "경기 시흥시 은행로 152",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44450524533843,
@@ -785,12 +785,12 @@
       "kakaoId": "18582527"
     },
     {
-      "id": "csv-sh-42",
+      "id": "csv-SHG-42",
       "name": "포케하우스",
       "rating": 4.9,
       "address": "경기 시흥시 장현능곡로 155",
       "category": "샐러드",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.371011970346,
@@ -804,12 +804,12 @@
       "kakaoId": "1677197262"
     },
     {
-      "id": "csv-sh-43",
+      "id": "csv-SHG-43",
       "name": "오이도조개92",
       "rating": 4.8,
       "address": "경기 시흥시 오이도로 135",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3481998359139,
@@ -823,12 +823,12 @@
       "kakaoId": "1543435199"
     },
     {
-      "id": "csv-sh-44",
+      "id": "csv-SHG-44",
       "name": "계수가든",
       "rating": 4.8,
       "address": "경기 시흥시 범안로266번길 11",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4589329095315,
@@ -842,12 +842,12 @@
       "kakaoId": "473592934"
     },
     {
-      "id": "csv-sh-45",
+      "id": "csv-SHG-45",
       "name": "814바베큐",
       "rating": 4.8,
       "address": "경기 시흥시 서촌상가3길 5",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3468519666235,
@@ -861,12 +861,12 @@
       "kakaoId": "237993827"
     },
     {
-      "id": "csv-sh-46",
+      "id": "csv-SHG-46",
       "name": "청춘조개 3호점",
       "rating": 4.8,
       "address": "경기 시흥시 오이도로 197",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.34340024269481,
@@ -880,12 +880,12 @@
       "kakaoId": "1955684403"
     },
     {
-      "id": "csv-sh-47",
+      "id": "csv-SHG-47",
       "name": "한정희게장&게국지",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 19-8",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36983611044737,
@@ -899,12 +899,12 @@
       "kakaoId": "742797131"
     },
     {
-      "id": "csv-sh-48",
+      "id": "csv-SHG-48",
       "name": "도톰카츠 배곧점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 61",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36770778391219,
@@ -918,12 +918,12 @@
       "kakaoId": "378161675"
     },
     {
-      "id": "csv-sh-49",
+      "id": "csv-SHG-49",
       "name": "짬뽕관 시흥플랑드르점",
       "rating": 4.8,
       "address": "경기 시흥시 장현능곡로 155",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.371052510752,
@@ -937,12 +937,12 @@
       "kakaoId": "1528493607"
     },
     {
-      "id": "csv-sh-50",
+      "id": "csv-SHG-50",
       "name": "거북섬베트남쌀국수",
       "rating": 4.8,
       "address": "경기 시흥시 거북섬2길 9",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32583794467142,
@@ -956,12 +956,12 @@
       "kakaoId": "2096508060"
     },
     {
-      "id": "csv-sh-51",
+      "id": "csv-SHG-51",
       "name": "고하이",
       "rating": 4.8,
       "address": "경기 시흥시 은계번영길 9",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43738584293389,
@@ -975,12 +975,12 @@
       "kakaoId": "238116495"
     },
     {
-      "id": "csv-sh-52",
+      "id": "csv-SHG-52",
       "name": "담양화덕숯불갈비",
       "rating": 4.8,
       "address": "경기 시흥시 하우로 110",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4650046869383,
@@ -994,12 +994,12 @@
       "kakaoId": "1276377824"
     },
     {
-      "id": "csv-sh-53",
+      "id": "csv-SHG-53",
       "name": "토키타코",
       "rating": 4.8,
       "address": "경기 시흥시 수인로3427번길 15",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4411290130304,
@@ -1013,12 +1013,12 @@
       "kakaoId": "686035426"
     },
     {
-      "id": "csv-sh-54",
+      "id": "csv-SHG-54",
       "name": "정정아식당 시흥정왕점",
       "rating": 4.8,
       "address": "경기 시흥시 서촌상가4길 20",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3457899197267,
@@ -1032,12 +1032,12 @@
       "kakaoId": "26822839"
     },
     {
-      "id": "csv-sh-55",
+      "id": "csv-SHG-55",
       "name": "청기와감자탕 배곧신도시점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 8",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36950037572538,
@@ -1051,12 +1051,12 @@
       "kakaoId": "1297185928"
     },
     {
-      "id": "csv-sh-56",
+      "id": "csv-SHG-56",
       "name": "공룡족발",
       "rating": 4.8,
       "address": "경기 시흥시 인선길 30",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.377530011028824,
@@ -1070,12 +1070,12 @@
       "kakaoId": "9651607"
     },
     {
-      "id": "csv-sh-57",
+      "id": "csv-SHG-57",
       "name": "까몬 시흥배곧점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 61",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.368334456657145,
@@ -1089,12 +1089,12 @@
       "kakaoId": "821067920"
     },
     {
-      "id": "csv-sh-58",
+      "id": "csv-SHG-58",
       "name": "행복한밥상",
       "rating": 4.8,
       "address": "경기 시흥시 거북섬1길 10",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32600576263487,
@@ -1108,12 +1108,12 @@
       "kakaoId": "2140535562"
     },
     {
-      "id": "csv-sh-59",
+      "id": "csv-SHG-59",
       "name": "신박한짬뽕",
       "rating": 4.8,
       "address": "경기 시흥시 은계중앙로 220",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44410750062557,
@@ -1127,12 +1127,12 @@
       "kakaoId": "1376599099"
     },
     {
-      "id": "csv-sh-60",
+      "id": "csv-SHG-60",
       "name": "호아 Hoa",
       "rating": 4.8,
       "address": "경기 시흥시 황고개로 536",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37850315555953,
@@ -1146,12 +1146,12 @@
       "kakaoId": "2096811722"
     },
     {
-      "id": "csv-sh-61",
+      "id": "csv-SHG-61",
       "name": "뉴욕해물칼국수",
       "rating": 4.8,
       "address": "경기 시흥시 하우로 178",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4703857026434,
@@ -1165,12 +1165,12 @@
       "kakaoId": "41569133"
     },
     {
-      "id": "csv-sh-62",
+      "id": "csv-SHG-62",
       "name": "따뜻한밥상 배곧점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로264번길 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3684609120137,
@@ -1184,12 +1184,12 @@
       "kakaoId": "2019839476"
     },
     {
-      "id": "csv-sh-63",
+      "id": "csv-SHG-63",
       "name": "봉평막국수 파주된장국밥 대야점",
       "rating": 4.8,
       "address": "경기 시흥시 은계로338번길 36",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.45105199207759,
@@ -1203,12 +1203,12 @@
       "kakaoId": "18871349"
     },
     {
-      "id": "csv-sh-64",
+      "id": "csv-SHG-64",
       "name": "통큰손쭈꾸미마을 배곧점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 21",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36939268405028,
@@ -1222,12 +1222,12 @@
       "kakaoId": "745052353"
     },
     {
-      "id": "csv-sh-65",
+      "id": "csv-SHG-65",
       "name": "대야원",
       "rating": 4.8,
       "address": "경기 시흥시 대골길 66",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44598743670834,
@@ -1241,12 +1241,12 @@
       "kakaoId": "12154108"
     },
     {
-      "id": "csv-sh-66",
+      "id": "csv-SHG-66",
       "name": "샤오텐 배곧점",
       "rating": 4.8,
       "address": "경기 시흥시 서울대학로278번길 61",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36853237403764,
@@ -1260,12 +1260,12 @@
       "kakaoId": "637611585"
     },
     {
-      "id": "csv-sh-67",
+      "id": "csv-SHG-67",
       "name": "수백당 시흥정왕점",
       "rating": 4.8,
       "address": "경기 시흥시 옥구상가4길 15",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.35151477440847,
@@ -1279,12 +1279,12 @@
       "kakaoId": "873739880"
     },
     {
-      "id": "csv-sh-68",
+      "id": "csv-SHG-68",
       "name": "올드페리도넛 시흥프리미엄아울렛점",
       "rating": 4.8,
       "address": "경기 시흥시 서해안로 699",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3792528211199,
@@ -1298,12 +1298,12 @@
       "kakaoId": "784597250"
     },
     {
-      "id": "csv-sh-69",
+      "id": "csv-SHG-69",
       "name": "뜨는청국장",
       "rating": 4.8,
       "address": "경기 시흥시 시청로72번길 16",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3816076788188,
@@ -1317,12 +1317,12 @@
       "kakaoId": "1356067132"
     },
     {
-      "id": "csv-sh-70",
+      "id": "csv-SHG-70",
       "name": "베이커리시즌",
       "rating": 4.8,
       "address": "경기 시흥시 황고개로 531",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37812332776218,
@@ -1336,12 +1336,12 @@
       "kakaoId": "1545279792"
     },
     {
-      "id": "csv-sh-71",
+      "id": "csv-SHG-71",
       "name": "순수면가",
       "rating": 4.8,
       "address": "경기 시흥시 측백나무길 26",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.382109842952765,
@@ -1355,12 +1355,12 @@
       "kakaoId": "1120508845"
     },
     {
-      "id": "csv-sh-72",
+      "id": "csv-SHG-72",
       "name": "촌정칼국수",
       "rating": 4.8,
       "address": "경기 시흥시 거북섬둘레길 5-14",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32562366049425,
@@ -1374,12 +1374,12 @@
       "kakaoId": "1441914701"
     },
     {
-      "id": "csv-sh-73",
+      "id": "csv-SHG-73",
       "name": "코다리장군 시흥능곡점",
       "rating": 4.8,
       "address": "경기 시흥시 승지로59번길 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36900532719774,
@@ -1393,12 +1393,12 @@
       "kakaoId": "2015021850"
     },
     {
-      "id": "csv-sh-74",
+      "id": "csv-SHG-74",
       "name": "조개브라더스",
       "rating": 4.7,
       "address": "경기 시흥시 오이도로 191",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.343843065411896,
@@ -1412,12 +1412,12 @@
       "kakaoId": "2121387631"
     },
     {
-      "id": "csv-sh-75",
+      "id": "csv-SHG-75",
       "name": "편백회관 시흥장곡점",
       "rating": 4.7,
       "address": "경기 시흥시 진말1로 8",
       "category": "샤브샤브",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3784632365124,
@@ -1431,12 +1431,12 @@
       "kakaoId": "186628593"
     },
     {
-      "id": "csv-sh-76",
+      "id": "csv-SHG-76",
       "name": "조개포차 3호점",
       "rating": 4.7,
       "address": "경기 시흥시 오이도로 211-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.342064541121,
@@ -1450,12 +1450,12 @@
       "kakaoId": "28473648"
     },
     {
-      "id": "csv-sh-77",
+      "id": "csv-SHG-77",
       "name": "카츠오모이 배곧본점",
       "rating": 4.7,
       "address": "경기 시흥시 서울대학로278번길 21",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36949873896778,
@@ -1469,12 +1469,12 @@
       "kakaoId": "1216461846"
     },
     {
-      "id": "csv-sh-78",
+      "id": "csv-SHG-78",
       "name": "만수정 시흥점",
       "rating": 4.7,
       "address": "경기 시흥시 과림저수지길 84-11",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.453060420541,
@@ -1488,12 +1488,12 @@
       "kakaoId": "19814736"
     },
     {
-      "id": "csv-sh-79",
+      "id": "csv-SHG-79",
       "name": "무공돈까스 시흥은계점",
       "rating": 4.7,
       "address": "경기 시흥시 은계번영길 23",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43699570480278,
@@ -1507,12 +1507,12 @@
       "kakaoId": "1111664726"
     },
     {
-      "id": "csv-sh-80",
+      "id": "csv-SHG-80",
       "name": "미가목장",
       "rating": 4.7,
       "address": "경기 시흥시 하우로 29",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4582347854695,
@@ -1526,12 +1526,12 @@
       "kakaoId": "1112835304"
     },
     {
-      "id": "csv-sh-81",
+      "id": "csv-SHG-81",
       "name": "신가네숯불꼼장어",
       "rating": 4.7,
       "address": "경기 시흥시 진말로19번길 3",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37897779386601,
@@ -1545,12 +1545,12 @@
       "kakaoId": "15823017"
     },
     {
-      "id": "csv-sh-82",
+      "id": "csv-SHG-82",
       "name": "미분당 시흥능곡점",
       "rating": 4.7,
       "address": "경기 시흥시 승지로69번길 9",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37023073615601,
@@ -1564,12 +1564,12 @@
       "kakaoId": "662399494"
     },
     {
-      "id": "csv-sh-83",
+      "id": "csv-SHG-83",
       "name": "진준필생칼국수",
       "rating": 4.7,
       "address": "경기 시흥시 엠티브이26로19번길 1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32120521053667,
@@ -1583,12 +1583,12 @@
       "kakaoId": "1780729802"
     },
     {
-      "id": "csv-sh-84",
+      "id": "csv-SHG-84",
       "name": "삼시세끼",
       "rating": 4.7,
       "address": "경기 시흥시 봉우재로 23-30",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3467518354917,
@@ -1602,12 +1602,12 @@
       "kakaoId": "459957673"
     },
     {
-      "id": "csv-sh-85",
+      "id": "csv-SHG-85",
       "name": "샤브마니아 시흥은계호수점",
       "rating": 4.7,
       "address": "경기 시흥시 은계중앙로 238",
       "category": "샤브샤브",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4453697183488,
@@ -1621,12 +1621,12 @@
       "kakaoId": "1778932232"
     },
     {
-      "id": "csv-sh-86",
+      "id": "csv-SHG-86",
       "name": "온니텐동",
       "rating": 4.7,
       "address": "경기 시흥시 매화마을1길 7",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.41737795547369,
@@ -1640,12 +1640,12 @@
       "kakaoId": "936034569"
     },
     {
-      "id": "csv-sh-87",
+      "id": "csv-SHG-87",
       "name": "참맛나뼈감자탕",
       "rating": 4.7,
       "address": "경기 시흥시 동서로 699",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3849563745688,
@@ -1659,12 +1659,12 @@
       "kakaoId": "1004725985"
     },
     {
-      "id": "csv-sh-88",
+      "id": "csv-SHG-88",
       "name": "고기원칙 시흥은계점",
       "rating": 4.7,
       "address": "경기 시흥시 은계번영길 21",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4371970985908,
@@ -1678,12 +1678,12 @@
       "kakaoId": "1956115383"
     },
     {
-      "id": "csv-sh-89",
+      "id": "csv-SHG-89",
       "name": "스시미사키",
       "rating": 4.7,
       "address": "경기 시흥시 서울대학로278번길 34",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3682047981069,
@@ -1697,12 +1697,12 @@
       "kakaoId": "1354292927"
     },
     {
-      "id": "csv-sh-90",
+      "id": "csv-SHG-90",
       "name": "긴자료코 배곧신도시점",
       "rating": 4.7,
       "address": "경기 시흥시 서울대학로264번길 44-4",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3671153244405,
@@ -1716,12 +1716,12 @@
       "kakaoId": "1879544164"
     },
     {
-      "id": "csv-sh-91",
+      "id": "csv-SHG-91",
       "name": "소소반점",
       "rating": 4.7,
       "address": "경기 시흥시 서울대학로278번길 19-8",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.369821198765464,
@@ -1735,12 +1735,12 @@
       "kakaoId": "995632374"
     },
     {
-      "id": "csv-sh-92",
+      "id": "csv-SHG-92",
       "name": "서울양평해장국",
       "rating": 4.7,
       "address": "경기 시흥시 비둘기공원7길 65",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44065249647052,
@@ -1754,12 +1754,12 @@
       "kakaoId": "395021461"
     },
     {
-      "id": "csv-sh-93",
+      "id": "csv-SHG-93",
       "name": "이삭토스트 시흥시화점",
       "rating": 4.7,
       "address": "경기 시흥시 옥구상가2길 4",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3537876627356,
@@ -1773,12 +1773,12 @@
       "kakaoId": "18419903"
     },
     {
-      "id": "csv-sh-94",
+      "id": "csv-SHG-94",
       "name": "고향참우마을",
       "rating": 4.7,
       "address": "경기 시흥시 마유로446번길 5",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3542594163671,
@@ -1792,12 +1792,12 @@
       "kakaoId": "8709701"
     },
     {
-      "id": "csv-sh-95",
+      "id": "csv-SHG-95",
       "name": "그대가오면",
       "rating": 4.7,
       "address": "경기 시흥시 배곧전원로 40-45",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.377089297618845,
@@ -1811,12 +1811,12 @@
       "kakaoId": "1886594041"
     },
     {
-      "id": "csv-sh-96",
+      "id": "csv-SHG-96",
       "name": "박동준베이커리",
       "rating": 4.7,
       "address": "경기 시흥시 비둘기공원7길 39",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4424762671072,
@@ -1830,12 +1830,12 @@
       "kakaoId": "712077085"
     },
     {
-      "id": "csv-sh-97",
+      "id": "csv-SHG-97",
       "name": "베이커리198페이지",
       "rating": 4.7,
       "address": "경기 시흥시 대은로 64",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.443487110195505,
@@ -1849,12 +1849,12 @@
       "kakaoId": "626753411"
     },
     {
-      "id": "csv-sh-98",
+      "id": "csv-SHG-98",
       "name": "교깃집",
       "rating": 4.7,
       "address": "경기 시흥시 은계로 260",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.444889489617786,
@@ -1868,12 +1868,12 @@
       "kakaoId": "337616710"
     },
     {
-      "id": "csv-sh-99",
+      "id": "csv-SHG-99",
       "name": "일품양평해장국 시흥거북섬점",
       "rating": 4.7,
       "address": "경기 시흥시 거북섬1길 10",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3259771488576,
@@ -1887,12 +1887,12 @@
       "kakaoId": "1281716070"
     },
     {
-      "id": "csv-sh-100",
+      "id": "csv-SHG-100",
       "name": "촌가 추어탕",
       "rating": 4.7,
       "address": "경기 시흥시 오동마을로5번길 3-6",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.353888019797,
@@ -1906,12 +1906,12 @@
       "kakaoId": "9454906"
     },
     {
-      "id": "csv-sh-101",
+      "id": "csv-SHG-101",
       "name": "피자스쿨 시흥장현지구점",
       "rating": 4.7,
       "address": "경기 시흥시 장현서3길 16",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37298175231367,
@@ -1925,12 +1925,12 @@
       "kakaoId": "1495397296"
     },
     {
-      "id": "csv-sh-102",
+      "id": "csv-SHG-102",
       "name": "옛날흑염소삼계탕",
       "rating": 4.7,
       "address": "경기 시흥시 봉우재로61번길 4-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.348172197127404,
@@ -1944,12 +1944,12 @@
       "kakaoId": "1348079133"
     },
     {
-      "id": "csv-sh-103",
+      "id": "csv-SHG-103",
       "name": "청수코다리",
       "rating": 4.7,
       "address": "경기 시흥시 군자로 316",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3581835547642,
@@ -1963,12 +1963,12 @@
       "kakaoId": "1938034142"
     },
     {
-      "id": "csv-sh-104",
+      "id": "csv-SHG-104",
       "name": "국민생고기 장곡점",
       "rating": 4.7,
       "address": "경기 시흥시 장곡로37번길 5-3",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37877952474892,
@@ -1982,12 +1982,12 @@
       "kakaoId": "1335441907"
     },
     {
-      "id": "csv-sh-105",
+      "id": "csv-SHG-105",
       "name": "라이스디노",
       "rating": 4.7,
       "address": "경기 시흥시 수인로 3249-3",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.438224830026435,
@@ -2001,12 +2001,12 @@
       "kakaoId": "1459505779"
     },
     {
-      "id": "csv-sh-106",
+      "id": "csv-SHG-106",
       "name": "미미한식탁 시흥장현점",
       "rating": 4.7,
       "address": "경기 시흥시 장현서3길 6",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37298472377522,
@@ -2020,12 +2020,12 @@
       "kakaoId": "1225560176"
     },
     {
-      "id": "csv-sh-107",
+      "id": "csv-SHG-107",
       "name": "종로5가곱창",
       "rating": 4.7,
       "address": "경기 시흥시 비둘기공원7길 22",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44396645757732,
@@ -2039,12 +2039,12 @@
       "kakaoId": "48491057"
     },
     {
-      "id": "csv-sh-108",
+      "id": "csv-SHG-108",
       "name": "바담칼국수",
       "rating": 4.6,
       "address": "경기 시흥시 오이도로157번길 1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3470177565946,
@@ -2058,12 +2058,12 @@
       "kakaoId": "1004412633"
     },
     {
-      "id": "csv-sh-109",
+      "id": "csv-SHG-109",
       "name": "해상공원횟집",
       "rating": 4.6,
       "address": "경기 시흥시 오이도로 129",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.34807753013402,
@@ -2077,12 +2077,12 @@
       "kakaoId": "16593284"
     },
     {
-      "id": "csv-sh-110",
+      "id": "csv-SHG-110",
       "name": "본가청담칼국수",
       "rating": 4.6,
       "address": "경기 시흥시 오이도로 235",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.341120239484,
@@ -2096,12 +2096,12 @@
       "kakaoId": "996368863"
     },
     {
-      "id": "csv-sh-111",
+      "id": "csv-SHG-111",
       "name": "오이도일품조개구이칼국수",
       "rating": 4.6,
       "address": "경기 시흥시 오이도로 129-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3480951066902,
@@ -2115,12 +2115,12 @@
       "kakaoId": "1653882769"
     },
     {
-      "id": "csv-sh-112",
+      "id": "csv-SHG-112",
       "name": "오이도조개수산 지패정",
       "rating": 4.6,
       "address": "경기 시흥시 오이도로 201",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3429366515891,
@@ -2134,12 +2134,12 @@
       "kakaoId": "1134515609"
     },
     {
-      "id": "csv-sh-113",
+      "id": "csv-SHG-113",
       "name": "이가네생칼국수",
       "rating": 4.6,
       "address": "경기 시흥시 신천3길 9",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43950756187043,
@@ -2153,12 +2153,12 @@
       "kakaoId": "194469373"
     },
     {
-      "id": "csv-sh-114",
+      "id": "csv-SHG-114",
       "name": "물왕버섯농원",
       "rating": 4.6,
       "address": "경기 시흥시 동서로 706-112",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3828737105063,
@@ -2172,12 +2172,12 @@
       "kakaoId": "12258097"
     },
     {
-      "id": "csv-sh-115",
+      "id": "csv-SHG-115",
       "name": "밥주까회주까",
       "rating": 4.6,
       "address": "경기 시흥시 오이도1길 39",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.34101010035741,
@@ -2191,12 +2191,12 @@
       "kakaoId": "25415461"
     },
     {
-      "id": "csv-sh-116",
+      "id": "csv-SHG-116",
       "name": "고바우덩어리생고기",
       "rating": 4.6,
       "address": "경기 시흥시 복지로99번길 11",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.448436156161605,
@@ -2210,12 +2210,12 @@
       "kakaoId": "15727457"
     },
     {
-      "id": "csv-sh-117",
+      "id": "csv-SHG-117",
       "name": "마주생태탕",
       "rating": 4.6,
       "address": "경기 시흥시 새재로17번길 19",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3820033134277,
@@ -2229,12 +2229,12 @@
       "kakaoId": "11573574"
     },
     {
-      "id": "csv-sh-118",
+      "id": "csv-SHG-118",
       "name": "미담",
       "rating": 4.6,
       "address": "경기 시흥시 하우로 41",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4589849087781,
@@ -2248,12 +2248,12 @@
       "kakaoId": "838790173"
     },
     {
-      "id": "csv-sh-119",
+      "id": "csv-SHG-119",
       "name": "올통",
       "rating": 4.6,
       "address": "경기 시흥시 비둘기공원1길 32",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44092549796071,
@@ -2267,12 +2267,12 @@
       "kakaoId": "2125235352"
     },
     {
-      "id": "csv-sh-120",
+      "id": "csv-SHG-120",
       "name": "지니오븐",
       "rating": 4.6,
       "address": "경기 시흥시 진말로 20",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3790327968242,
@@ -2286,12 +2286,12 @@
       "kakaoId": "1384579066"
     },
     {
-      "id": "csv-sh-121",
+      "id": "csv-SHG-121",
       "name": "순이네닭강정",
       "rating": 4.6,
       "address": "경기 시흥시 삼미시장2길 41",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4401696090229,
@@ -2305,12 +2305,12 @@
       "kakaoId": "1659447855"
     },
     {
-      "id": "csv-sh-122",
+      "id": "csv-SHG-122",
       "name": "두툼한가 시흥장곡점",
       "rating": 4.6,
       "address": "경기 시흥시 장곡로 39-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3792329221001,
@@ -2324,12 +2324,12 @@
       "kakaoId": "1317185695"
     },
     {
-      "id": "csv-sh-123",
+      "id": "csv-SHG-123",
       "name": "웨인스버거",
       "rating": 4.6,
       "address": "경기 시흥시 은계남로 12",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43617135305586,
@@ -2343,12 +2343,12 @@
       "kakaoId": "1922048784"
     },
     {
-      "id": "csv-sh-124",
+      "id": "csv-SHG-124",
       "name": "전라도집밥 2호점",
       "rating": 4.6,
       "address": "경기 시흥시 월곶중앙로70번안길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.39154023605471,
@@ -2362,12 +2362,12 @@
       "kakaoId": "743577138"
     },
     {
-      "id": "csv-sh-125",
+      "id": "csv-SHG-125",
       "name": "경기도왕만두",
       "rating": 4.6,
       "address": "경기 시흥시 시흥대로789번길 6-7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.40787760409,
@@ -2381,12 +2381,12 @@
       "kakaoId": "1653651436"
     },
     {
-      "id": "csv-sh-126",
+      "id": "csv-SHG-126",
       "name": "거북썸소곱창",
       "rating": 4.6,
       "address": "경기 시흥시 거북섬둘레길 5-14",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3256171466282,
@@ -2400,12 +2400,12 @@
       "kakaoId": "500231853"
     },
     {
-      "id": "csv-sh-127",
+      "id": "csv-SHG-127",
       "name": "복돼지토종순대국",
       "rating": 4.6,
       "address": "경기 시흥시 능곡군자4길 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36779572695311,
@@ -2419,12 +2419,12 @@
       "kakaoId": "1616726090"
     },
     {
-      "id": "csv-sh-128",
+      "id": "csv-SHG-128",
       "name": "선불후면",
       "rating": 4.6,
       "address": "경기 시흥시 수인로3312번길 16",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.439893297797305,
@@ -2438,12 +2438,12 @@
       "kakaoId": "936904426"
     },
     {
-      "id": "csv-sh-129",
+      "id": "csv-SHG-129",
       "name": "무한리필 조개구이 시흥배곧점",
       "rating": 4.6,
       "address": "경기 시흥시 서울대학로264번길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3691598909744,
@@ -2457,12 +2457,12 @@
       "kakaoId": "738414309"
     },
     {
-      "id": "csv-sh-130",
+      "id": "csv-SHG-130",
       "name": "은행제빵소",
       "rating": 4.6,
       "address": "경기 시흥시 은행로 154",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4447421130235,
@@ -2476,12 +2476,12 @@
       "kakaoId": "233202377"
     },
     {
-      "id": "csv-sh-131",
+      "id": "csv-SHG-131",
       "name": "서천한우곱창전문점",
       "rating": 4.6,
       "address": "경기 시흥시 호현로22번길 22-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4407103370836,
@@ -2495,12 +2495,12 @@
       "kakaoId": "21288554"
     },
     {
-      "id": "csv-sh-132",
+      "id": "csv-SHG-132",
       "name": "홍가네감자탕 본점",
       "rating": 4.6,
       "address": "경기 시흥시 함송로14번길 13-5",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3630508696173,
@@ -2514,12 +2514,12 @@
       "kakaoId": "27185121"
     },
     {
-      "id": "csv-sh-133",
+      "id": "csv-SHG-133",
       "name": "나나돼지갈비",
       "rating": 4.6,
       "address": "경기 시흥시 중심상가로 49",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3523240932144,
@@ -2533,12 +2533,12 @@
       "kakaoId": "701369975"
     },
     {
-      "id": "csv-sh-134",
+      "id": "csv-SHG-134",
       "name": "백세풍천장어",
       "rating": 4.6,
       "address": "경기 시흥시 금화로202번길 164",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37750041712143,
@@ -2552,12 +2552,12 @@
       "kakaoId": "27099437"
     },
     {
-      "id": "csv-sh-135",
+      "id": "csv-SHG-135",
       "name": "숯성고기 시흥시청본점",
       "rating": 4.6,
       "address": "경기 시흥시 시청전원마을길 47",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3772949577174,
@@ -2571,12 +2571,12 @@
       "kakaoId": "64564598"
     },
     {
-      "id": "csv-sh-136",
+      "id": "csv-SHG-136",
       "name": "짜장명",
       "rating": 4.6,
       "address": "경기 시흥시 서울대학로278번길 61",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.368185327696054,
@@ -2590,12 +2590,12 @@
       "kakaoId": "2063861673"
     },
     {
-      "id": "csv-sh-137",
+      "id": "csv-SHG-137",
       "name": "생고기마을",
       "rating": 4.6,
       "address": "경기 시흥시 오동마을로6번안길 14",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3521531052554,
@@ -2609,12 +2609,12 @@
       "kakaoId": "541254833"
     },
     {
-      "id": "csv-sh-138",
+      "id": "csv-SHG-138",
       "name": "구들짱삼겹살전문점 신천점",
       "rating": 4.6,
       "address": "경기 시흥시 비둘기공원5길 15",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4425270941469,
@@ -2628,12 +2628,12 @@
       "kakaoId": "8778364"
     },
     {
-      "id": "csv-sh-139",
+      "id": "csv-SHG-139",
       "name": "아초원 부천직영점",
       "rating": 4.6,
       "address": "경기 시흥시 호현로 275",
       "category": "아시아음식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4629360542169,
@@ -2647,12 +2647,12 @@
       "kakaoId": "1836959494"
     },
     {
-      "id": "csv-sh-140",
+      "id": "csv-SHG-140",
       "name": "옛날국밥 시흥본점",
       "rating": 4.6,
       "address": "경기 시흥시 능곡번영길 26",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37006381678307,
@@ -2666,12 +2666,12 @@
       "kakaoId": "919049308"
     },
     {
-      "id": "csv-sh-141",
+      "id": "csv-SHG-141",
       "name": "통굴통굴",
       "rating": 4.6,
       "address": "경기 시흥시 비둘기공원4길 9",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44336136091133,
@@ -2685,12 +2685,12 @@
       "kakaoId": "246912337"
     },
     {
-      "id": "csv-sh-142",
+      "id": "csv-SHG-142",
       "name": "팡뜨랑 베이커리 본점",
       "rating": 4.6,
       "address": "경기 시흥시 서울대학로278번길 19-13",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37013766050947,
@@ -2704,12 +2704,12 @@
       "kakaoId": "178975388"
     },
     {
-      "id": "csv-sh-143",
+      "id": "csv-SHG-143",
       "name": "두거리우신탕 시흥능곡직영점",
       "rating": 4.6,
       "address": "경기 시흥시 능곡번영길 30",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.370056932959834,
@@ -2723,12 +2723,12 @@
       "kakaoId": "1738025890"
     },
     {
-      "id": "csv-sh-144",
+      "id": "csv-SHG-144",
       "name": "메송순대국 본점",
       "rating": 4.6,
       "address": "경기 시흥시 죽율로 111-11",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3549270983933,
@@ -2742,12 +2742,12 @@
       "kakaoId": "24267982"
     },
     {
-      "id": "csv-sh-145",
+      "id": "csv-SHG-145",
       "name": "양도둑 은계점",
       "rating": 4.6,
       "address": "경기 시흥시 은계남로 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43601333739757,
@@ -2761,12 +2761,12 @@
       "kakaoId": "903969060"
     },
     {
-      "id": "csv-sh-146",
+      "id": "csv-SHG-146",
       "name": "장떡즉석떡볶이",
       "rating": 4.6,
       "address": "경기 시흥시 장곡로49번길 6",
       "category": "분식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3790821010008,
@@ -2780,12 +2780,12 @@
       "kakaoId": "1612009232"
     },
     {
-      "id": "csv-sh-147",
+      "id": "csv-SHG-147",
       "name": "태경부 양꼬치&훠궈",
       "rating": 4.6,
       "address": "경기 시흥시 은계번영길 7",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43703046529213,
@@ -2799,12 +2799,12 @@
       "kakaoId": "1992307577"
     },
     {
-      "id": "csv-sh-148",
+      "id": "csv-SHG-148",
       "name": "해우",
       "rating": 4.6,
       "address": "경기 시흥시 승지로59번길 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.368683562337885,
@@ -2818,12 +2818,12 @@
       "kakaoId": "1582084979"
     },
     {
-      "id": "csv-sh-149",
+      "id": "csv-SHG-149",
       "name": "화로구이 소요일 시흥대야직영점",
       "rating": 4.6,
       "address": "경기 시흥시 비둘기공원6길 13-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.442289988935954,
@@ -2837,12 +2837,12 @@
       "kakaoId": "1841046654"
     },
     {
-      "id": "csv-sh-150",
+      "id": "csv-SHG-150",
       "name": "탐라담 배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로278번길 19-8",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36970207684147,
@@ -2856,12 +2856,12 @@
       "kakaoId": "339048246"
     },
     {
-      "id": "csv-sh-151",
+      "id": "csv-SHG-151",
       "name": "버거리 시흥센트럴점",
       "rating": 4.5,
       "address": "경기 시흥시 수인로3312번길 16",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44157477362375,
@@ -2875,12 +2875,12 @@
       "kakaoId": "1025445916"
     },
     {
-      "id": "csv-sh-152",
+      "id": "csv-SHG-152",
       "name": "르플로",
       "rating": 4.5,
       "address": "경기 시흥시 거북섬4길 6",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32328762682927,
@@ -2894,12 +2894,12 @@
       "kakaoId": "937259593"
     },
     {
-      "id": "csv-sh-153",
+      "id": "csv-SHG-153",
       "name": "명성손만두전골 배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 26-32",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36660899846766,
@@ -2913,12 +2913,12 @@
       "kakaoId": "1535543702"
     },
     {
-      "id": "csv-sh-154",
+      "id": "csv-SHG-154",
       "name": "스시초이스 은계점",
       "rating": 4.5,
       "address": "경기 시흥시 은계로142번길 7-11",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.435884664830716,
@@ -2932,12 +2932,12 @@
       "kakaoId": "2023693912"
     },
     {
-      "id": "csv-sh-155",
+      "id": "csv-SHG-155",
       "name": "춘천명동닭갈비",
       "rating": 4.5,
       "address": "경기 시흥시 호현로 16-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44178185376987,
@@ -2951,12 +2951,12 @@
       "kakaoId": "16299895"
     },
     {
-      "id": "csv-sh-156",
+      "id": "csv-SHG-156",
       "name": "바다수퍼해물천하조개구이 거북섬점",
       "rating": 4.5,
       "address": "경기 시흥시 거북섬로 116",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.32003451253775,
@@ -2970,12 +2970,12 @@
       "kakaoId": "1471242232"
     },
     {
-      "id": "csv-sh-157",
+      "id": "csv-SHG-157",
       "name": "쇼텐 배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로278번길 43-7",
       "category": "술집",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36850605901223,
@@ -2989,12 +2989,12 @@
       "kakaoId": "1202012346"
     },
     {
-      "id": "csv-sh-158",
+      "id": "csv-SHG-158",
       "name": "형제들감자탕 정왕로데오점",
       "rating": 4.5,
       "address": "경기 시흥시 중심상가2길 22",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3448882212154,
@@ -3008,12 +3008,12 @@
       "kakaoId": "41778204"
     },
     {
-      "id": "csv-sh-159",
+      "id": "csv-SHG-159",
       "name": "대야잔치국수",
       "rating": 4.5,
       "address": "경기 시흥시 호현로103번길 13-2",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4476996616679,
@@ -3027,12 +3027,12 @@
       "kakaoId": "1984570729"
     },
     {
-      "id": "csv-sh-160",
+      "id": "csv-SHG-160",
       "name": "백년식당 시흥본점",
       "rating": 4.5,
       "address": "경기 시흥시 은행로 165",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.44558417854716,
@@ -3046,12 +3046,12 @@
       "kakaoId": "1907290719"
     },
     {
-      "id": "csv-sh-161",
+      "id": "csv-SHG-161",
       "name": "초밥광 시흥은계호수점",
       "rating": 4.5,
       "address": "경기 시흥시 은계호수로 49",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4458355693327,
@@ -3065,12 +3065,12 @@
       "kakaoId": "789855727"
     },
     {
-      "id": "csv-sh-162",
+      "id": "csv-SHG-162",
       "name": "김치찌개 미화식당 월곶점",
       "rating": 4.5,
       "address": "경기 시흥시 동서로10번길 2",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.389836373018746,
@@ -3084,12 +3084,12 @@
       "kakaoId": "483704283"
     },
     {
-      "id": "csv-sh-163",
+      "id": "csv-SHG-163",
       "name": "금란교동짬뽕 월곶점",
       "rating": 4.5,
       "address": "경기 시흥시 월곶중앙로 47",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.38808151186118,
@@ -3103,12 +3103,12 @@
       "kakaoId": "50570084"
     },
     {
-      "id": "csv-sh-164",
+      "id": "csv-SHG-164",
       "name": "금의옥식(화산시래기붕어찜)",
       "rating": 4.5,
       "address": "경기 시흥시 시흥대로 249",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36327996462486,
@@ -3122,12 +3122,12 @@
       "kakaoId": "19366199"
     },
     {
-      "id": "csv-sh-165",
+      "id": "csv-SHG-165",
       "name": "목구멍 시흥배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36892652125418,
@@ -3141,12 +3141,12 @@
       "kakaoId": "1104792324"
     },
     {
-      "id": "csv-sh-166",
+      "id": "csv-SHG-166",
       "name": "육미제당 시흥정왕점",
       "rating": 4.5,
       "address": "경기 시흥시 정왕대로 178",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.347810700489376,
@@ -3160,12 +3160,12 @@
       "kakaoId": "1793778683"
     },
     {
-      "id": "csv-sh-167",
+      "id": "csv-SHG-167",
       "name": "촌놈생고기",
       "rating": 4.5,
       "address": "경기 시흥시 범안로 314",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4549027922485,
@@ -3179,12 +3179,12 @@
       "kakaoId": "288454281"
     },
     {
-      "id": "csv-sh-168",
+      "id": "csv-SHG-168",
       "name": "플루크 가드니아 거북섬점 물의길 숲의길",
       "rating": 4.5,
       "address": "경기 시흥시 거북섬둘레길 10",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3246919468857,
@@ -3198,12 +3198,12 @@
       "kakaoId": "702578180"
     },
     {
-      "id": "csv-sh-169",
+      "id": "csv-SHG-169",
       "name": "BHC치킨 시흥장현점",
       "rating": 4.5,
       "address": "경기 시흥시 장현서2길 5",
       "category": "치킨",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37163655978865,
@@ -3217,12 +3217,12 @@
       "kakaoId": "1656086177"
     },
     {
-      "id": "csv-sh-170",
+      "id": "csv-SHG-170",
       "name": "값진한우 목감본점",
       "rating": 4.5,
       "address": "경기 시흥시 산현마을길 33-1",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.375650656464934,
@@ -3236,12 +3236,12 @@
       "kakaoId": "615395606"
     },
     {
-      "id": "csv-sh-171",
+      "id": "csv-SHG-171",
       "name": "만미가셀프민물장어",
       "rating": 4.5,
       "address": "경기 시흥시 계수로 219",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.452800154962,
@@ -3255,12 +3255,12 @@
       "kakaoId": "45733323"
     },
     {
-      "id": "csv-sh-172",
+      "id": "csv-SHG-172",
       "name": "미각반점",
       "rating": 4.5,
       "address": "경기 시흥시 소망공원로 232",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.33283867155261,
@@ -3274,12 +3274,12 @@
       "kakaoId": "833873950"
     },
     {
-      "id": "csv-sh-173",
+      "id": "csv-SHG-173",
       "name": "미즈컨테이너 시흥프리미엄아울렛점",
       "rating": 4.5,
       "address": "경기 시흥시 서해안로 699",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37983575571081,
@@ -3293,12 +3293,12 @@
       "kakaoId": "1246697444"
     },
     {
-      "id": "csv-sh-174",
+      "id": "csv-SHG-174",
       "name": "어부파스타",
       "rating": 4.5,
       "address": "경기 시흥시 은계번영길 40",
       "category": "양식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43652724190666,
@@ -3312,12 +3312,12 @@
       "kakaoId": "1784283071"
     },
     {
-      "id": "csv-sh-175",
+      "id": "csv-SHG-175",
       "name": "하루동",
       "rating": 4.5,
       "address": "경기 시흥시 장현장곡로 10",
       "category": "일식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.37851365465371,
@@ -3331,12 +3331,12 @@
       "kakaoId": "978938248"
     },
     {
-      "id": "csv-sh-176",
+      "id": "csv-SHG-176",
       "name": "하영각",
       "rating": 4.5,
       "address": "경기 시흥시 은행로149번길 1",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4441425834828,
@@ -3350,12 +3350,12 @@
       "kakaoId": "1593533120"
     },
     {
-      "id": "csv-sh-177",
+      "id": "csv-SHG-177",
       "name": "강짚탄",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3692585759885,
@@ -3369,12 +3369,12 @@
       "kakaoId": "332688404"
     },
     {
-      "id": "csv-sh-178",
+      "id": "csv-SHG-178",
       "name": "핫토끼마라탕",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 35",
       "category": "중식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3674850286909,
@@ -3388,12 +3388,12 @@
       "kakaoId": "1373988661"
     },
     {
-      "id": "csv-sh-179",
+      "id": "csv-SHG-179",
       "name": "동명닭집 배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 7",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3691442377079,
@@ -3407,12 +3407,12 @@
       "kakaoId": "1941422077"
     },
     {
-      "id": "csv-sh-180",
+      "id": "csv-SHG-180",
       "name": "명가",
       "rating": 4.5,
       "address": "경기 시흥시 새재로 27",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.381650061655215,
@@ -3426,12 +3426,12 @@
       "kakaoId": "1081545354"
     },
     {
-      "id": "csv-sh-181",
+      "id": "csv-SHG-181",
       "name": "배스킨라빈스 시흥은계점",
       "rating": 4.5,
       "address": "경기 시흥시 은계번영길 9",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43763126480852,
@@ -3445,12 +3445,12 @@
       "kakaoId": "166308876"
     },
     {
-      "id": "csv-sh-182",
+      "id": "csv-SHG-182",
       "name": "샐러디 배곧아브뉴프랑점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 35",
       "category": "샐러드",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.367700498469716,
@@ -3464,12 +3464,12 @@
       "kakaoId": "1459823081"
     },
     {
-      "id": "csv-sh-183",
+      "id": "csv-SHG-183",
       "name": "어여쁜뜰안",
       "rating": 4.5,
       "address": "경기 시흥시 은행로167번길 12",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.445094113132,
@@ -3483,12 +3483,12 @@
       "kakaoId": "11257202"
     },
     {
-      "id": "csv-sh-184",
+      "id": "csv-SHG-184",
       "name": "정든한우 소머리국밥 배곧신도시점",
       "rating": 4.5,
       "address": "경기 시흥시 배곧5로 66-11",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.38232941830104,
@@ -3502,12 +3502,12 @@
       "kakaoId": "1374244798"
     },
     {
-      "id": "csv-sh-185",
+      "id": "csv-SHG-185",
       "name": "천서방김밥 배곧점",
       "rating": 4.5,
       "address": "경기 시흥시 서울대학로264번길 26-12",
       "category": "분식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36748434672668,
@@ -3521,12 +3521,12 @@
       "kakaoId": "1036307818"
     },
     {
-      "id": "csv-sh-186",
+      "id": "csv-SHG-186",
       "name": "하우농원오리마을",
       "rating": 4.5,
       "address": "경기 시흥시 하우로122번길 44",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4699460253564,
@@ -3540,12 +3540,12 @@
       "kakaoId": "16382080"
     },
     {
-      "id": "csv-sh-187",
+      "id": "csv-SHG-187",
       "name": "학교앞옛날떡볶이 본점",
       "rating": 4.5,
       "address": "경기 시흥시 능곡군자1길 67",
       "category": "분식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.36595877599451,
@@ -3559,12 +3559,12 @@
       "kakaoId": "441394762"
     },
     {
-      "id": "csv-sh-188",
+      "id": "csv-SHG-188",
       "name": "형제들감자탕 대야점",
       "rating": 4.5,
       "address": "경기 시흥시 비둘기공원7길 48",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.4419012551986,
@@ -3578,12 +3578,12 @@
       "kakaoId": "611962096"
     },
     {
-      "id": "csv-sh-189",
+      "id": "csv-SHG-189",
       "name": "황금코다리 시흥물왕점",
       "rating": 4.5,
       "address": "경기 시흥시 동서로857번길 28-2",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.384073119207,
@@ -3597,12 +3597,12 @@
       "kakaoId": "519479702"
     },
     {
-      "id": "csv-sh-190",
+      "id": "csv-SHG-190",
       "name": "수산물대통령",
       "rating": 4.5,
       "address": "경기 시흥시 옥구상가3길 15-6",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3534710175668,
@@ -3616,12 +3616,12 @@
       "kakaoId": "1017519362"
     },
     {
-      "id": "csv-sh-191",
+      "id": "csv-SHG-191",
       "name": "신사우 물갈비 시흥은계점",
       "rating": 4.5,
       "address": "경기 시흥시 은계로142번길 19",
       "category": "한식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.43539794142425,
@@ -3635,12 +3635,12 @@
       "kakaoId": "1460807538"
     },
     {
-      "id": "csv-sh-192",
+      "id": "csv-SHG-192",
       "name": "프랑세즈과자점",
       "rating": 4.5,
       "address": "경기 시흥시 능곡로 188",
       "category": "간식",
-      "city": "sh",
+      "city": "SHG",
       "source": "csv",
       "matchStatus": "matched",
       "lat": 37.3683704186947,

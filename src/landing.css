@@ -70,6 +70,19 @@ a {
   font-size: 12px;
 }
 
+.intro-link {
+  padding: 10px 15px;
+  border: 1px solid #cdbfb0;
+  border-radius: 999px;
+  color: #713d35;
+  background: #fffaf2;
+  font-size: 12px;
+  font-weight: 800;
+  transition: background .2s, transform .2s;
+}
+.intro-link:hover { background: #f3e2d5; transform: translateY(-2px); }
+.intro-link:focus-visible { outline: 3px solid #bd5446; outline-offset: 3px; }
+
 .visitor-stats {
   display: flex;
   justify-content: flex-end;

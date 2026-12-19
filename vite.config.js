@@ -9,6 +9,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(process.cwd(), 'index.html'),
+        about: resolve(process.cwd(), 'about.html'),
         ...Object.fromEntries(
           Object.values(GYEONGGI_CITIES).map((code) => [code, resolve(process.cwd(), `resto_${code}.html`)]),
         ),
