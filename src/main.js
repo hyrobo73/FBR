@@ -117,7 +117,6 @@ const state = {
   locationMarker: null,
   selectedPlaceId: null,
   detailRequestId: 0,
-  popupRequestId: 0,
 };
 
 let mapLocationButton;
@@ -270,6 +269,8 @@ function updateDialog(place, { preserveReviewView = false } = {}) {
 async function openPlaceDialog(place) {
   state.selectedPlaceId = place.id;
   const requestId = ++state.detailRequestId;
+  const hadPlaceUrl = Boolean(getKakaoPlaceUrl(place));
+  elements.dialogDragHandle.setAttribute('aria-label', isMobileLayout() ? '상세 패널 크기 조절' : '음식점 정보창 이동: 방향키 사용');
   updateDialog(place);
   elements.dialog.style.removeProperty('--sheet-height');
   elements.dialog.classList.remove('is-dragging');
@@ -286,6 +287,9 @@ async function openPlaceDialog(place) {
     if (requestId !== state.detailRequestId || state.selectedPlaceId !== place.id) return;
     Object.assign(place, details);
     updateDialog(place, { preserveReviewView: true });
+    if (!hadPlaceUrl && getKakaoPlaceUrl(place) && elements.dialog.classList.contains('showing-reviews')) {
+      showReviewsForPlace(place);
+    }
     elements.dialogHelp.textContent = '카카오 평점과 방문자 리뷰는 카카오맵 상세 페이지에서 확인할 수 있어요.';
   } catch {
     if (requestId !== state.detailRequestId) return;
@@ -295,12 +299,8 @@ async function openPlaceDialog(place) {
 
 function handlePlaceSelect(place) {
   selectListItem(place);
-  if (isMobileLayout()) {
-    openPlaceDialog(place);
-    showReviewsForPlace(place);
-    return;
-  }
-  openKakaoPlacePopup(place);
+  openPlaceDialog(place);
+  showReviewsForPlace(place);
 }
 
 function getKakaoPlaceUrl(place) {
@@ -322,41 +322,6 @@ function showReviews(event) {
   event.preventDefault();
   const place = state.allPlaces.find((item) => item.id === state.selectedPlaceId);
   if (place) showReviewsForPlace(place);
-}
-
-async function openKakaoPlacePopup(place) {
-  const requestId = ++state.popupRequestId;
-  const popupName = 'kakao-place-details';
-  const knownUrl = getKakaoPlaceUrl(place);
-  const popup = window.open(knownUrl || 'about:blank', popupName, 'popup=yes,width=520,height=760,resizable=yes,scrollbars=yes');
-  if (!popup) {
-    setStatus('브라우저에서 팝업을 허용해 주세요.', 'notice');
-    return;
-  }
-
-  if (knownUrl) {
-    popup.focus();
-    return;
-  }
-
-  popup.document.title = '카카오맵 장소 찾는 중';
-  popup.document.body.textContent = `${place.name}의 카카오맵 장소 정보를 찾고 있습니다…`;
-  popup.document.body.style.cssText = 'margin:0;display:grid;place-items:center;height:100vh;font:14px sans-serif;color:#625b55;background:#fffaf5';
-
-  try {
-    const details = await findPlaceDetails(place);
-    if (requestId !== state.popupRequestId || popup.closed) return;
-    Object.assign(place, details);
-    const url = getKakaoPlaceUrl(place);
-    if (!url) throw new Error('일치하는 카카오맵 장소가 없습니다.');
-    popup.location.replace(url);
-  } catch (error) {
-    if (requestId !== state.popupRequestId || popup.closed) return;
-    popup.document.title = '카카오맵 장소 검색 결과 없음';
-    popup.document.body.textContent = `${place.name}: ${error.message}`;
-    popup.document.body.style.cssText = 'margin:0;padding:32px;display:grid;place-items:center;min-height:100vh;box-sizing:border-box;text-align:center;font:14px/1.7 sans-serif;color:#625b55;background:#fffaf5';
-    setStatus(`${place.name}: ${error.message}`, 'notice');
-  }
 }
 
 async function loadRestaurants() {
@@ -541,13 +506,21 @@ function bindEvents() {
   elements.dialog.addEventListener('click', (event) => {
     if (!isMobileLayout() && event.target === elements.dialog) closePlacePanel();
   });
+  const moveDialog = (centerX, centerY) => {
+    const rect = elements.dialog.getBoundingClientRect();
+    const halfWidth = Math.min(rect.width / 2, window.innerWidth / 2);
+    const halfHeight = Math.min(rect.height / 2, window.innerHeight / 2);
+    elements.dialog.style.setProperty('--dialog-x', `${Math.max(halfWidth, Math.min(window.innerWidth - halfWidth, centerX))}px`);
+    elements.dialog.style.setProperty('--dialog-y', `${Math.max(halfHeight, Math.min(window.innerHeight - halfHeight, centerY))}px`);
+  };
   const finishDialogDrag = (event) => {
     if (!dialogDrag || event.pointerId !== dialogDrag.pointerId) return;
-    const currentHeight = elements.dialog.getBoundingClientRect().height;
-    const viewportHeight = window.innerHeight;
-    const heightRatio = currentHeight / viewportHeight;
-    const snapRatio = heightRatio < 0.48 ? 0.34 : heightRatio < 0.8 ? 0.62 : 1;
-    elements.dialog.style.setProperty('--sheet-height', `${snapRatio * 100}dvh`);
+    if (dialogDrag.mobile) {
+      const currentHeight = elements.dialog.getBoundingClientRect().height;
+      const heightRatio = currentHeight / window.innerHeight;
+      const snapRatio = heightRatio < 0.48 ? 0.34 : heightRatio < 0.8 ? 0.62 : 1;
+      elements.dialog.style.setProperty('--sheet-height', `${snapRatio * 100}dvh`);
+    }
     elements.dialog.classList.remove('is-dragging');
     syncMapControlsWithPanels();
     if (elements.dialogDragHandle.hasPointerCapture(event.pointerId)) {
@@ -556,12 +529,17 @@ function bindEvents() {
     dialogDrag = null;
   };
   elements.dialogDragHandle.addEventListener('pointerdown', (event) => {
-    if (!isMobileLayout() || !elements.dialog.classList.contains('is-open') || event.button !== 0) return;
+    if (!elements.dialog.classList.contains('is-open') || event.button !== 0) return;
     event.preventDefault();
+    const rect = elements.dialog.getBoundingClientRect();
     dialogDrag = {
       pointerId: event.pointerId,
+      mobile: isMobileLayout(),
+      startX: event.clientX,
       startY: event.clientY,
-      startHeight: elements.dialog.getBoundingClientRect().height,
+      startHeight: rect.height,
+      centerX: rect.left + rect.width / 2,
+      centerY: rect.top + rect.height / 2,
     };
     elements.dialog.classList.add('is-dragging');
     elements.dialogDragHandle.setPointerCapture(event.pointerId);
@@ -569,6 +547,10 @@ function bindEvents() {
   elements.dialogDragHandle.addEventListener('pointermove', (event) => {
     if (!dialogDrag || event.pointerId !== dialogDrag.pointerId) return;
     event.preventDefault();
+    if (!dialogDrag.mobile) {
+      moveDialog(dialogDrag.centerX + event.clientX - dialogDrag.startX, dialogDrag.centerY + event.clientY - dialogDrag.startY);
+      return;
+    }
     const minHeight = window.innerHeight * 0.3;
     const maxHeight = window.innerHeight;
     const height = Math.max(minHeight, Math.min(maxHeight, dialogDrag.startHeight + dialogDrag.startY - event.clientY));
@@ -578,7 +560,17 @@ function bindEvents() {
   elements.dialogDragHandle.addEventListener('pointerup', finishDialogDrag);
   elements.dialogDragHandle.addEventListener('pointercancel', finishDialogDrag);
   elements.dialogDragHandle.addEventListener('keydown', (event) => {
-    if (!isMobileLayout() || !elements.dialog.classList.contains('is-open') || !['ArrowUp', 'ArrowDown'].includes(event.key)) return;
+    if (!elements.dialog.classList.contains('is-open')) return;
+    if (!isMobileLayout()) {
+      const directions = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+      const direction = directions[event.key];
+      if (!direction) return;
+      event.preventDefault();
+      const rect = elements.dialog.getBoundingClientRect();
+      moveDialog(rect.left + rect.width / 2 + direction[0] * 20, rect.top + rect.height / 2 + direction[1] * 20);
+      return;
+    }
+    if (!['ArrowUp', 'ArrowDown'].includes(event.key)) return;
     event.preventDefault();
     const currentRatio = elements.dialog.getBoundingClientRect().height / window.innerHeight;
     const nextRatio = event.key === 'ArrowUp'
@@ -586,6 +578,11 @@ function bindEvents() {
       : (currentRatio > 0.8 ? 0.62 : 0.34);
     elements.dialog.style.setProperty('--sheet-height', `${nextRatio * 100}dvh`);
     syncMapControlsWithPanels();
+  });
+  window.addEventListener('resize', () => {
+    if (isMobileLayout() || !elements.dialog.classList.contains('is-open') || !elements.dialog.style.getPropertyValue('--dialog-x')) return;
+    const rect = elements.dialog.getBoundingClientRect();
+    moveDialog(rect.left + rect.width / 2, rect.top + rect.height / 2);
   });
 }
 

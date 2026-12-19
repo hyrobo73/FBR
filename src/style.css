@@ -1718,12 +1718,50 @@ h1 {
 }
 
 .place-dialog.showing-reviews {
-  width: min(900px, calc(100% - 24px));
+  width: min(430px, calc(100% - 24px));
   height: min(88vh, 820px);
   max-height: 88vh;
   padding: 16px;
   overflow: hidden;
   background: #fffdf9;
+}
+
+@media (min-width: 761px) and (pointer: fine), (min-width: 761px) and (pointer: none), (min-width: 1367px) {
+  .place-dialog.is-open {
+    position: fixed;
+    z-index: 12;
+    top: var(--dialog-y, 50%);
+    left: var(--dialog-x, 50%);
+    transform: translate(-50%, -50%);
+  }
+
+  .dialog-drag-handle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    z-index: 3;
+    display: block;
+    width: 120px;
+    height: 16px;
+    transform: translateX(-50%);
+    cursor: grab;
+    touch-action: none;
+  }
+
+  .dialog-drag-handle::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    width: 48px;
+    height: 4px;
+    border-radius: 4px;
+    background: #b9b1a7;
+    transform: translateX(-50%);
+  }
+
+  .dialog-drag-handle:active { cursor: grabbing; }
+  .dialog-drag-handle:focus-visible { outline: 2px solid #537763; }
 }
 
 .place-dialog.showing-reviews> :not(.review-view):not(.dialog-close):not(.dialog-drag-handle) {
