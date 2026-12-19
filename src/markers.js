@@ -55,7 +55,7 @@ export function createMarkerLabels(position, place, showRatings = true) {
 
 export function updateMarkerLabels(labels, map, level) {
   labels.ratingOverlay?.setMap(level <= 3 ? map : null);
-  labels.nameOverlay.setMap(level <= 1 ? map : null);
+  labels.nameOverlay.setMap(level <= 2 ? map : null);
 }
 
 export function createMarkerManager(map, onSelect, { showRatings = false } = {}) {
